@@ -1,4 +1,4 @@
-# source https://cohn.mit.edu/grassmannian/, read 2026-12-30T03:26:21Z, unofficial copy
+# source https://cohn.mit.edu/grassmannian/, read 2026-12-30T17:27:30Z, unofficial copy
 ref	names	title
 1	K. M. Anstreicher	Improved linear programming bounds for antipodal spherical codes
 2	D. M. Appleby	Symmetric informationally complete–positive operator valued measures and the extended Clifford group
@@ -30,7 +30,7 @@ ref	names	title
 28	J. Creignou	Constructions of Grassmannian simplices
 29	S. R. Davis	Proving the existence of equichordal tight fusion frames using the Newton-Kantorovich theorem
 30	P. Delsarte, J. M. Goethals, and J. J. Seidel	Bounds for systems of lines, and Jacobi polynomials
-31	J. D. Endres	Real Grassmannian line & subspace packing records (121 Gr(1, m) + 13 Lean-certified Gr(n ≥ 2, m) + 10 P64 records) with 272 Lean 4.36.0 kernel certificates
+31	J. D. Endres	Real Grassmannian line & subspace packing records (122 Gr(1, m) + 13 Lean-certified Gr(n ≥ 2, m) + 10 P64 records) with 274 Lean 4.36.0 kernel certificates
 32	B. Et-Taoui	Infinite family of equi-isoclinic planes in Euclidean odd dimensional spaces and of complex symmetric conference matrices of odd orders
 33	E. Fadeev	Records and proofs
 34	M. Fickus, J. W. Iverson, J. Jasper, and E. J. King	Grassmannian codes from paired difference sets
@@ -50,17 +50,19 @@ ref	names	title
 48	P. W. H. Lemmens and J. J. Seidel	Equi-isoclinic subspaces of Euclidean spaces
 49	S. Lin	Sixteen lines, projector relations, and the limits of multipoint energy bounds
 50	J. H. van Lint and J. J. Seidel	Equilateral point sets in elliptic geometry
-51	B. D. McKay and E. Spence	Classification of regular two-graphs on 36 and 38 vertices
-52	B. Meadows	packing-records: candidate improvements to record tables for packing, codes, energy and Thomson problems
-53	D. G. Mixon and H. Parshall	Globally optimizing small codes in real projective spaces
-54	D. G. Mixon and H. Parshall	The optimal packing of eight points in the real projective plane
-55	R. E. A. C. Paley	On orthogonal matrices
-56	J. M. Renes	Equiangular tight frames from Paley tournaments
-57	J. Singer	A theorem in finite projective geometry and some applications to number theory
-58	N. J. A. Sloane	Table of best Grassmannian packings
-59	E. Spence	Regular two-graphs on 36 vertices
-60	L. Fejes Tóth	Distribution of points in the elliptic plane
-61	J. C. Tremain	Concrete constructions of real equiangular line sets
-62	R. Vos	Resolutions in the Conway-Hardin-Sloane Grassmannian packing table (v2)
-63	G. Zauner	Quantendesigns: Grundzüge einer nichtkommutativen Designtheorie
-64	zzzcy	The most separated family of subspaces
+51	W. Lyle	Exact algebraic, Krawczyk-certified, and pure Lean 4.37.1 orthoplex-optimal Grassmannian packings in G(3, ℝ^9) and G(4, ℝ^12)
+52	W. Lyle	Exact orthoplex-optimal Grassmannian packings in G(3, ℝ^9) and G(3, ℝ^8), exact Z13 packings in G(2, ℝ^12), and 86 substantial improvements to Cohn's Grassmannian table
+53	B. D. McKay and E. Spence	Classification of regular two-graphs on 36 and 38 vertices
+54	B. Meadows	packing-records: candidate improvements to record tables for packing, codes, energy and Thomson problems
+55	D. G. Mixon and H. Parshall	Globally optimizing small codes in real projective spaces
+56	D. G. Mixon and H. Parshall	The optimal packing of eight points in the real projective plane
+57	R. E. A. C. Paley	On orthogonal matrices
+58	J. M. Renes	Equiangular tight frames from Paley tournaments
+59	J. Singer	A theorem in finite projective geometry and some applications to number theory
+60	N. J. A. Sloane	Table of best Grassmannian packings
+61	E. Spence	Regular two-graphs on 36 vertices
+62	L. Fejes Tóth	Distribution of points in the elliptic plane
+63	J. C. Tremain	Concrete constructions of real equiangular line sets
+64	R. Vos	Resolutions in the Conway-Hardin-Sloane Grassmannian packing table (v2)
+65	G. Zauner	Quantendesigns: Grundzüge einer nichtkommutativen Designtheorie
+66	zzzcy	The most separated family of subspaces
