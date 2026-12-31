@@ -1,3 +1,5 @@
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/TheBenMeadows/cohn-grassmannian-mirror/badge)](https://scorecard.dev/viewer/?uri=github.com/TheBenMeadows/cohn-grassmannian-mirror)
+
 # cohn-grassmannian-mirror
 
 This repository is an unofficial copy of the values and credits in Henry Cohn's table of Grassmannian packings at https://cohn.mit.edu/grassmannian/. The page is read once an hour, and a commit is made when a row or a reference changed since the last read. It is here for programs that cannot load cohn.mit.edu and need to check their rows against the table.
